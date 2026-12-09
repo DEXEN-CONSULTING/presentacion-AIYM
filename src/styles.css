@@ -1,15 +1,16 @@
-/* Paleta de @even/ui (theme.css) */
+/* Paleta de Atleta (apps/web/src/app/globals.css, rama multideporte) */
 :root {
-  --grass: #82e657;
-  --evergreen: #023828;
-  --shamrock: #299e66;
-  --aqua: #c3feff;
-  --offwhite: #fefeeb;
+  --grass: #4785ff;
+  --evergreen: #0a0e18;
+  --shamrock: #1d4ed8;
+  --aqua: #e8eefb;
+  --offwhite: #fafaf7;
+  --gold: #f2b705;
   --ink: #141512;
 
-  --sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --sans: "Inter", system-ui, sans-serif;
   --mono: "DM Mono", ui-monospace, monospace;
-  --serif: "Instrument Serif", Georgia, serif;
+  --serif: "Barlow Condensed", "Arial Narrow", sans-serif;
 
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -27,10 +28,10 @@ body {
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
 
 /* Tonos */
-.tone-evergreen { --bg: var(--evergreen); --fg: var(--offwhite); --accent: var(--grass); --dim: var(--offwhite); --muted: rgb(254 254 235 / 0.55); --card: #0a4632; --line: rgb(254 254 235 / 0.14); }
-.tone-offwhite { --bg: var(--offwhite); --fg: var(--evergreen); --accent: var(--shamrock); --dim: var(--evergreen); --muted: rgb(2 56 40 / 0.55); --card: #ffffff; --line: rgb(2 56 40 / 0.12); }
-.tone-grass { --bg: var(--grass); --fg: var(--evergreen); --accent: var(--evergreen); --dim: rgb(2 56 40 / 0.62); --muted: rgb(2 56 40 / 0.66); --card: #a4ef82; --line: rgb(2 56 40 / 0.16); }
-.tone-aqua { --bg: var(--aqua); --fg: var(--evergreen); --accent: var(--evergreen); --dim: rgb(2 56 40 / 0.5); --muted: rgb(2 56 40 / 0.6); --card: #e6ffff; --line: rgb(2 56 40 / 0.14); }
+.tone-evergreen { --bg: var(--evergreen); --fg: #f2f5fa; --accent: var(--gold); --dim: #f2f5fa; --muted: rgb(242 245 250 / 0.55); --card: #131a29; --line: rgb(242 245 250 / 0.14); }
+.tone-offwhite { --bg: var(--offwhite); --fg: #1c1917; --accent: var(--shamrock); --dim: #1c1917; --muted: rgb(28 25 23 / 0.55); --card: #ffffff; --line: rgb(28 25 23 / 0.12); }
+.tone-grass { --bg: var(--grass); --fg: #ffffff; --accent: var(--gold); --dim: rgb(255 255 255 / 0.85); --muted: rgb(255 255 255 / 0.7); --card: #5e93ff; --line: rgb(255 255 255 / 0.25); }
+.tone-aqua { --bg: var(--aqua); --fg: var(--evergreen); --accent: var(--shamrock); --dim: rgb(10 14 24 / 0.62); --muted: rgb(10 14 24 / 0.6); --card: #ffffff; --line: rgb(10 14 24 / 0.14); }
 
 /* Escenario fijo 1600×900 escalado a la ventana: mismo layout y mismas coordenadas de cursor en todas las pantallas */
 .viewport { position: fixed; inset: 0; display: grid; place-items: center; overflow: hidden; }
@@ -48,11 +49,13 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   display: flex; flex-direction: column; justify-content: space-between;
 }
 .hub-wordmark { width: 150px; height: auto; display: block; margin-left: -14px; }
+.hub-wordmark-text { font-family: var(--serif); font-weight: 700; font-size: 46px; letter-spacing: 0.06em; color: var(--evergreen); line-height: 1; }
+.hub-wordmark-text span { color: var(--gold); }
 .hub-title { font-weight: 800; font-size: 64px; line-height: 0.98; letter-spacing: -0.035em; }
 .hub-title em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; color: var(--shamrock); }
-.hub-meta { font-family: var(--mono); font-size: 16px; line-height: 1.7; color: rgb(2 56 40 / 0.6); }
-.hub-hint { font-family: var(--mono); font-size: 14px; color: rgb(2 56 40 / 0.5); display: flex; gap: 18px; }
-.kbd { display: inline-block; border: 1px solid rgb(2 56 40 / 0.25); border-radius: 6px; padding: 0 6px; margin-right: 4px; }
+.hub-meta { font-family: var(--mono); font-size: 16px; line-height: 1.7; color: rgb(10 14 24 / 0.6); }
+.hub-hint { font-family: var(--mono); font-size: 14px; color: rgb(10 14 24 / 0.5); display: flex; gap: 18px; }
+.kbd { display: inline-block; border: 1px solid rgb(10 14 24 / 0.25); border-radius: 6px; padding: 0 6px; margin-right: 4px; }
 
 .wheel { position: absolute; left: 560px; top: 0; width: 960px; height: 900px; perspective: 1800px; touch-action: none; cursor: grab; }
 .wheel:active { cursor: grabbing; }
@@ -61,7 +64,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   border-radius: 36px; background: var(--bg); color: var(--fg);
   padding: 44px 52px; overflow: hidden;
   display: flex; flex-direction: column; justify-content: space-between;
-  box-shadow: 0 30px 80px -30px rgb(2 56 40 / 0.35), 0 0 0 1px var(--line);
+  box-shadow: 0 30px 80px -30px rgb(10 14 24 / 0.35), 0 0 0 1px var(--line);
   will-change: transform, opacity;
   user-select: none;
 }
@@ -180,18 +183,18 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .phones { position: relative; height: 500px; margin-top: 24px; }
 .phone {
   position: absolute; top: 0; left: 50%; width: 230px; height: 440px; margin-left: -115px; border-radius: 40px;
-  background: var(--offwhite); color: var(--evergreen); padding: 14px; box-shadow: 0 0 0 8px #0b2b20, 0 40px 80px -30px rgb(0 0 0 / 0.6);
+  background: var(--offwhite); color: var(--evergreen); padding: 14px; box-shadow: 0 0 0 8px #0a0e18, 0 40px 80px -30px rgb(0 0 0 / 0.6);
   display: flex; flex-direction: column; gap: 10px; overflow: hidden;
 }
-.phone .notch { width: 70px; height: 18px; border-radius: 99px; background: #0b2b20; align-self: center; margin-bottom: 4px; }
+.phone .notch { width: 70px; height: 18px; border-radius: 99px; background: #0a0e18; align-self: center; margin-bottom: 4px; }
 .phone .ph-head { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15px; }
 .phone .ph-head svg { width: 22px; height: 22px; color: var(--grass); }
-.phone .ph-item { background: #fff; border-radius: 16px; padding: 10px; display: flex; gap: 10px; align-items: center; box-shadow: 0 0 0 1px rgb(2 56 40 / 0.08); }
+.phone .ph-item { background: #fff; border-radius: 16px; padding: 10px; display: flex; gap: 10px; align-items: center; box-shadow: 0 0 0 1px rgb(10 14 24 / 0.08); }
 .phone .ph-img { width: 42px; height: 42px; border-radius: 12px; background: var(--aqua); flex: none; }
 .phone .ph-lines { flex: 1; display: flex; flex-direction: column; gap: 6px; }
-.phone .ph-lines i { display: block; height: 8px; border-radius: 99px; background: rgb(2 56 40 / 0.12); }
-.phone .ph-btn { margin-top: auto; background: var(--grass); border-radius: 99px; padding: 13px; text-align: center; font-weight: 700; font-size: 15px; }
-.phone .ph-label { font-family: var(--mono); font-size: 13px; color: rgb(2 56 40 / 0.6); text-align: center; }
+.phone .ph-lines i { display: block; height: 8px; border-radius: 99px; background: rgb(10 14 24 / 0.12); }
+.phone .ph-btn { margin-top: auto; background: var(--grass); color: #fff; border-radius: 99px; padding: 13px; text-align: center; font-weight: 700; font-size: 15px; }
+.phone .ph-label { font-family: var(--mono); font-size: 13px; color: rgb(10 14 24 / 0.6); text-align: center; }
 .phones-title { font-weight: 800; font-size: 80px; letter-spacing: -0.045em; }
 
 /* Typewriter y stream */
@@ -220,14 +223,14 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   position: fixed; left: 50%; bottom: 22px; z-index: 50;
   display: flex; align-items: center; gap: 12px; padding: 12px 20px 12px 16px; border-radius: 99px;
   background: var(--evergreen); color: var(--offwhite); font-family: var(--sans); font-weight: 600; font-size: 15px;
-  box-shadow: 0 20px 50px -20px rgb(0 0 0 / 0.5), 0 0 0 1px rgb(130 230 87 / 0.35);
+  box-shadow: 0 20px 50px -20px rgb(0 0 0 / 0.5), 0 0 0 1px rgb(242 183 5 / 0.35);
 }
-.live-dot { width: 10px; height: 10px; border-radius: 99px; background: var(--grass); box-shadow: 0 0 0 0 rgb(130 230 87 / 0.7); animation: pulse 1.6s ease-out infinite; }
-@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgb(130 230 87 / 0.7); } 70% { box-shadow: 0 0 0 10px rgb(130 230 87 / 0); } 100% { box-shadow: 0 0 0 0 rgb(130 230 87 / 0); } }
+.live-dot { width: 10px; height: 10px; border-radius: 99px; background: var(--gold); box-shadow: 0 0 0 0 rgb(242 183 5 / 0.7); animation: pulse 1.6s ease-out infinite; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgb(242 183 5 / 0.7); } 70% { box-shadow: 0 0 0 10px rgb(242 183 5 / 0); } 100% { box-shadow: 0 0 0 0 rgb(242 183 5 / 0); } }
 .host-badge {
   position: fixed; right: 18px; top: 16px; z-index: 50; display: flex; align-items: center; gap: 10px;
   font-family: var(--mono); font-size: 13px; padding: 8px 14px; border-radius: 99px;
-  background: rgb(2 56 40 / 0.85); color: var(--offwhite); backdrop-filter: blur(8px);
+  background: rgb(10 14 24 / 0.85); color: var(--offwhite); backdrop-filter: blur(8px);
 }
 .cursor { position: absolute; left: 0; top: 0; z-index: 40; pointer-events: none; }
 .cursor svg { width: 30px; height: 30px; filter: drop-shadow(0 4px 8px rgb(0 0 0 / 0.3)); }
@@ -255,7 +258,7 @@ body { -webkit-tap-highlight-color: transparent; overscroll-behavior: none; }
 .portrait .hub-title { font-size: 92px; }
 .portrait .hub-meta { font-size: 22px; }
 .portrait .hint-desktop { display: none; }
-.portrait .hint-touch { display: block; position: absolute; left: 0; right: 0; bottom: 64px; text-align: center; font-family: var(--mono); font-size: 22px; color: rgb(2 56 40 / 0.5); }
+.portrait .hint-touch { display: block; position: absolute; left: 0; right: 0; bottom: 64px; text-align: center; font-family: var(--mono); font-size: 22px; color: rgb(10 14 24 / 0.5); }
 .portrait .hub-side .hint-touch { position: fixed; }
 .portrait .wheel { left: 0; top: 380px; width: 900px; height: 1220px; perspective: 2400px; }
 .portrait .card { left: 60px; top: 290px; width: 780px; height: 640px; border-radius: 44px; padding: 52px 52px 48px; }
@@ -320,7 +323,7 @@ body { -webkit-tap-highlight-color: transparent; overscroll-behavior: none; }
 .vs-replay svg { width: 18px; height: 18px; }
 .vs-phones { display: flex; gap: 44px; }
 .vs-col { display: flex; flex-direction: column; align-items: center; gap: 18px; }
-.vs-phone { width: 330px; height: 562px; border-radius: 42px; padding: 10px; background: #0b2b20; box-shadow: 0 0 0 2px rgb(254 254 235 / 0.12), 0 40px 80px -30px rgb(0 0 0 / 0.6); }
+.vs-phone { width: 330px; height: 562px; border-radius: 42px; padding: 10px; background: #0a0e18; box-shadow: 0 0 0 2px rgb(242 245 250 / 0.12), 0 40px 80px -30px rgb(0 0 0 / 0.6); }
 .vs-phone video { width: 100%; height: 100%; object-fit: cover; border-radius: 33px; display: block; background: #fff; }
 .vs-label { font-family: var(--mono); font-size: 18px; color: var(--muted); }
 .vs-after .vs-label { color: var(--accent); }

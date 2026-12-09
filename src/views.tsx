@@ -122,18 +122,18 @@ function Typewriter({ v }: { v: Extract<View, { k: "type" }> }) {
 }
 
 const SNIPPETS = [
-  "export const createServicePayments = (cfg) => ({",
-  "  commission: (amount) => round(amount * cfg.rate),",
-  "it('cobra una sola vez', async () => {",
-  "  expect(pos.payments).toHaveLength(1);",
-  "router.post('/pay', validate(paySchema), pay);",
-  "logger.error({ err, reqId }, 'pago rechazado');",
-  "const total = await montoDeCobro(orden);",
-  "z.object({ amount: z.number().positive() })",
-  "await expect(page.getByText('Pagado')).toBeVisible();",
-  "import { Card } from '@even/ui';",
-  "turbo run typecheck lint test build",
-  "if (!res.ok) throw new PaymentError(res);",
+  "export const createRoutine = (input) => ({",
+  "  discipline: 'swim',",
+  "  endurance: { steps: [...] },",
+  "});",
+  "const zones = await trpc.zones.list.query({ athleteId });",
+  "ecos = minutes * zonePoints * sportFactor;",
+  "await trpc.plans.schedule.mutate({ planId, athleteId });",
+  "it('calcula los ECOs de la semana', () => {",
+  "  expect(week.ecos).toBe(779);",
+  "zones: ['Z1', 'Z2', 'Z3', 'Z4', 'Z5'],",
+  "import { estimate } from '@atleta/endurance';",
+  "rpe: 7, comment: 'Serie dura al final',",
 ];
 
 function Stream({ v }: { v: Extract<View, { k: "stream" }> }) {
@@ -326,11 +326,11 @@ function Merge({ v }: { v: Extract<View, { k: "merge" }> }) {
                 <div className="bar" style={{ width: "55%", marginTop: 8 }} />
               </div>
               <div className="app-file">
-                commissionCalculator.js
+                zones-aiym.ts
                 <br />
-                payments/
+                endurance/
                 <br />
-                ui/
+                plans/
               </div>
             </motion.div>
           );
@@ -467,7 +467,7 @@ function Phones({ v }: { v: Extract<View, { k: "phones" }> }) {
                 </div>
               ))}
               <div className="ph-btn">Pagar</div>
-              <div className="ph-label">@even/ui</div>
+              <div className="ph-label">Atleta</div>
             </motion.div>
           );
         })}
@@ -541,7 +541,7 @@ function Fin() {
         <Asterisk className="fin-ast" />
       </motion.div>
       <Rise i={3} className="fin-t">Gracias.</Rise>
-      <Rise i={5} className="fin-m">Arturo Gómez · Estancia en Even · Dataframe AI · 2026</Rise>
+      <Rise i={5} className="fin-m">Arturo Gómez · DEXEN Consulting · Atleta Multideporte · 2026</Rise>
     </>
   );
 }

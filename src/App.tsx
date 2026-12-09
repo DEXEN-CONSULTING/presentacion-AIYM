@@ -17,7 +17,7 @@ const clipCard = (L: Layout) =>
 const CLIP_FULL = "inset(0px 0px 0px 0px round 0px)";
 const MORPH_MS = LITE ? 700 : 900;
 
-const TONE_BG: Record<Tone, string> = { evergreen: "#023828", offwhite: "#fefeeb", grass: "#82e657", aqua: "#c3feff" };
+const TONE_BG: Record<Tone, string> = { evergreen: "#0a0e18", offwhite: "#fafaf7", grass: "#4785ff", aqua: "#e8eefb" };
 const mod = (a: number, n: number) => ((a % n) + n) % n;
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
@@ -84,20 +84,20 @@ function Hub({ offset, onPick, onDrag }: { offset: MotionValue<number>; onPick: 
     <div className="hub tone-offwhite" style={{ background: "var(--offwhite)" }}>
       <div className="hub-side">
         <div>
-          <img className="hub-wordmark" src="/brand/even-wordmark-evergreen.svg" alt="Even" />
+          <div className="hub-wordmark-text">ATLETA<span>.</span></div>
         </div>
         <div>
           <motion.div className="hub-title" initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1, ease: EASE }}>
-            No muere,
+            Atleta
             <br />
-            <em>cambia.</em>
+            <em>Multideporte.</em>
           </motion.div>
           <div className="hub-meta" style={{ marginTop: 28 }}>
             Arturo Gómez
             <br />
-            Estancia profesional · Even
+            Propuesta para All In Your Mind
             <br />
-            ago – nov 2026
+            9 de diciembre de 2026
           </div>
         </div>
         <div className="hub-hint hint-desktop">
@@ -283,7 +283,7 @@ function HostCursor({ c }: { c: Cursor }) {
   return (
     <motion.div className="cursor" style={{ x, y }} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
       <svg viewBox="0 0 24 24">
-        <path d="M4 3l7 18 2.6-7.4L21 11z" fill="#82e657" stroke="#023828" strokeWidth={1.6} strokeLinejoin="round" />
+        <path d="M4 3l7 18 2.6-7.4L21 11z" fill="#f2b705" stroke="#0a0e18" strokeWidth={1.6} strokeLinejoin="round" />
       </svg>
       <span>Arturo</span>
     </motion.div>
